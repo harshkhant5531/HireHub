@@ -1,0 +1,38 @@
+name: hirehub
+description: "HireHub - Discover your next career opportunity"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  http: ^1.2.1
+  url_launcher: ^6.3.0
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  flutter_html: ^3.0.0-beta.2
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/HireHub.png"
+  remove_alpha_ios: true
+  background_color: "#FFFFFF"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
